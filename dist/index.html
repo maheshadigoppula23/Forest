@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+    <title>Telangana Forest Park</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
+    <meta content="Forest" name="author" />
+    <!-- App favicon -->
+    <link rel="shortcut icon" href="assets/images/Tslogo.png">
+
+    <!-- jquery.vectormap css -->
+    <link href="assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.css" rel="stylesheet"
+        type="text/css" />
+
+    <link rel="stylesheet" href="assets/libs/morris.js/morris.css">
+
+    <!-- DataTables -->
+    <link href="assets/libs/datatables.net-bs4/css/dataTables.bootstrap4.min.css" rel="stylesheet" type="text/css" />
+
+    <!-- Responsive datatable examples -->
+    <link href="assets/libs/datatables.net-responsive-bs4/css/responsive.bootstrap4.min.css" rel="stylesheet"
+        type="text/css" />
+
+    <!-- Bootstrap Css -->
+    <link href="assets/css/bootstrap.min.css" id="bootstrap-style" rel="stylesheet" type="text/css" />
+    <!-- Icons Css -->
+    <link href="assets/css/icons.min.css" rel="stylesheet" type="text/css" />
+    <!-- App Css-->
+    <link href="assets/css/app.min.css" id="app-style" rel="stylesheet" type="text/css" />
+<style>
+    .logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo span.logo-lg {
+  display: flex;
+  align-items: center;
+}
+
+.logo .logo-text {
+  color: white;
+  font-weight: bold;
+  margin: 0 0 0 8px;
+  line-height: 24px;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* When sidebar is collapsed */
+.vertical-collpsed .logo .logo-text {
+  opacity: 0;
+  visibility: hidden;
+  width: 0;
+  overflow: hidden;
+}
+
+/* When sidebar is open */
+.logo .logo-text {
+  opacity: 1;
+  visibility: visible;
+}
+
+</style>
+</head>
+
+<body data-topbar="dark">
+
+    <!-- Begin page -->
+    <div id="layout-wrapper">
+
+        
+        <header id="page-topbar">
+            <div class="navbar-header">
+                <div class="d-flex align-items-center">
+                    <!-- LOGO -->
+                    <div class="navbar-brand-box">
+                        <a href="index.html" class="logo logo-dark">
+                            <span class="logo-sm">
+                                <img src="assets/images/Tslogo.png" alt="logo-sm-dark" height="60">
+                            </span>
+                            <span class="logo-lg">
+                                <img src="assets/images/Tslogo.png" alt="logo-dark" height="60">
+                                
+                            </span>
+                        </a>
+
+                       <a href="index.html" class="logo logo-light">
+  <span class="logo-sm">
+    <img src="assets/images/Tslogo.png" alt="logo-sm-light" height="60">
+  </span>
+  <span class="logo-lg">
+    <img src="assets/images/Tslogo.png" alt="logo-light" height="60">
+    <p class="logo-text">Telangana Forest Park</p>
+  </span>
+</a>
+
+                    </div>
+
+                    <button type="button" class="btn btn-sm px-3 font-size-24 header-item waves-effect" id="vertical-menu-btn">
+                        <i class="ri-menu-2-line align-middle"></i>
+                    </button>
+
+                    <!-- App Search-->
+                    <form class="app-search d-none d-lg-block">
+                        <div class="position-relative">
+                            <input type="text" class="form-control" placeholder="Search...">
+                            <span class="ri-search-line"></span>
+                        </div>
+                    
+                    </form>
+                     <div class="dropdown d-inline-block user-dropdown">
+                        <button type="button" class="btn header-item waves-effect " id="page-header-user-dropdown"
+                            data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            
+                            <span class="d-none d-xl-inline-block ms-1">Select Park</span>
+                            <i class="mdi mdi-chevron-down d-none d-xl-inline-block"></i>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <!-- item-->
+                            <a class="dropdown-item" href="#">Telangana Park</a>
+                            <a class="dropdown-item" href="#">National Park</a>
+                            
+                            
+                        </div>
+                    </div>
+
+                   
+                </div>
+
+                <div class="d-flex">
+
+                    <div class="dropdown d-none d-lg-inline-block ms-1">
+                        <button type="button" class="btn header-item noti-icon waves-effect" data-toggle="fullscreen">
+                            <i class="ri-fullscreen-line"></i>
+                        </button>
+                    </div>
+
+                 
+                    <div class="dropdown d-inline-block user-dropdown">
+                        <button type="button" class="btn header-item waves-effect" id="page-header-user-dropdown"
+                            data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <img class="rounded-circle header-profile-user" src="assets/images/user.png"
+                                alt="Header Avatar">
+                            <span class="d-none d-xl-inline-block ms-1">Admin</span>
+                            <i class="mdi mdi-chevron-down d-none d-xl-inline-block"></i>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <!-- item-->
+                            <a class="dropdown-item" href="index.html"><i class="ri-user-line align-middle me-1"></i> Profile</a>
+                            <a class="dropdown-item" href="index.html"><i class="ri-wallet-2-line align-middle me-1"></i> My Wallet</a>
+                            <a class="dropdown-item d-block" href="#"><span class="badge bg-success float-end mt-1">11</span><i class="ri-settings-2-line align-middle me-1"></i> Settings</a>
+                            <a class="dropdown-item" href="auth-lock-screen.html"><i class="ri-lock-unlock-line align-middle me-1"></i> Lock screen</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item text-danger" href="auth-login.html"><i class="ri-shut-down-line align-middle me-1 text-danger"></i> Logout</a>
+                        </div>
+                    </div>
+
+                   
+            
+                </div>
+            </div>
+        </header>
+
+        <!-- ========== Left Sidebar Start ========== -->
+        <div class="vertical-menu">
+
+            <div data-simplebar class="h-100">
+
+                <!--- Sidemenu -->
+                <div id="sidebar-menu">
+                    <!-- Left Menu Start -->
+                    <ul class="metismenu list-unstyled" id="side-menu">
+                        <li class="menu-title">Menu</li>
+
+                        <li>
+                            <a href="index.html" class="waves-effect">
+                                <i class="ri-dashboard-line"></i><span class="badge rounded-pill bg-success float-end">3</span>
+                                <span>Dashboard</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="Invoice-Creation.html" class=" waves-effect">
+                                <i class="ri-calendar-2-line"></i>
+                                <span>Create Invoice</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="invoice-collection.html" class=" waves-effect">
+                                <i class="ri-chat-1-line"></i>
+                                <span>Invoice Collection</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="Park-Dept-Invoices.html" class=" waves-effect">
+                                <i class="ri-profile-line"></i>
+                                <span>Park/Dept Invoices</span>
+                            </a>
+                        </li>
+
+                         <li>
+                            <a href="Vendors.html" class=" waves-effect">
+                               <i class="ri-account-circle-line"></i>
+                                <span>Vendors</span>
+                            </a>
+                        </li>
+
+
+                    </ul>
+                </div>
+                <!-- Sidebar -->
+            </div>
+        </div>
+        <!-- Left Sidebar End -->
+
+        
+
+        <!-- ============================================================== -->
+        <!-- Start right Content here -->
+        <!-- ============================================================== -->
+        <div class="main-content">
+
+            <div class="page-content">
+                <div class="container-fluid">
+
+                    <!-- start page title -->
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                                <h4 class="mb-sm-0">Dashboard</h4>
+
+                                
+
+                            </div>
+                        </div>
+                    </div>
+                    <!-- end page title -->
+
+
+                    <div class="row">
+                        <div class="col-xl-12">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <div class="d-flex">
+                                                <div class="flex-1 overflow-hidden">
+                                                    <h4 class="mb-2">Total Departments</h4>
+                                                    <p class="text-truncate font-size-14 mb-0">₹ 4</p>
+                                                    
+                                                </div>
+                                                <div class="text-primary ms-auto">
+                                                    <i class="ri-stack-line font-size-24"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="card-body border-top py-3">
+                                            <div class="text-truncate">
+                                                <span class="badge bg-success-subtle text-success font-size-11"><i
+                                                        class="mdi mdi-menu-up"> </i> View all</span>
+                                                <span class="text-muted ms-2">From previous period</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <div class="d-flex">
+                                                <div class="flex-1 overflow-hidden">
+                                                    <h4 class="mb-2">Invoice Generated (Oct)</h4>
+                                                    <p class="text-truncate font-size-14 mb-0">₹1,25,000</p>
+                                                </div>
+                                                <div class="text-primary ms-auto">
+                                                    <i class="ri-store-2-line font-size-24"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-body border-top py-3">
+                                            <div class="text-truncate">
+                                                <span class="badge bg-info-subtle text-info font-size-11"><i
+                                                        class="mdi mdi-menu-up"> </i> View all </span>
+                                                <span class="text-muted ms-2">From previous period</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <div class="d-flex">
+                                                <div class="flex-1 overflow-hidden">
+                                                    <h4 class="mb-2">Total Collected (Oct)</h4>
+                                                    <p class="text-truncate font-size-14 mb-0">₹95,000</p>
+                                                </div>
+                                                <div class="text-primary ms-auto">
+                                                    <i class="ri-briefcase-4-line font-size-24"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-body border-top py-3">
+                                            <div class="text-truncate">
+                                                <span class="badge bg-danger-subtle text-danger font-size-11"><i
+                                                        class="mdi mdi-menu-up"> </i> View all </span>
+                                                <span class="text-muted ms-2">From previous period</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                 <div class="col-md-4">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <div class="d-flex">
+                                                <div class="flex-1 overflow-hidden">
+                                                    <h4 class="mb-2">Interest Generated</h4>
+                                                    <p class="text-truncate font-size-14 mb-0">₹3,500</p>
+                                                </div>
+                                                <div class="text-primary ms-auto">
+                                                    <i class="ri-briefcase-4-line font-size-24"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="card-body border-top py-3">
+                                            <div class="text-truncate">
+                                                <span class="badge bg-primary-subtle text-primary font-size-11"><i
+                                                        class="mdi mdi-menu-up"> </i> View all </span>
+                                                <span class="text-muted ms-2">From previous period</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <div class="d-flex">
+                                                <div class="flex-1 overflow-hidden">
+                                                   <h4 class="mb-2">Interest Collected</h4>
+                                                    <p class="text-truncate font-size-14 mb-0">₹2,000</p>
+                                                </div>
+                                                <div class="text-primary ms-auto">
+                                                    <i class="ri-stack-line font-size-24"></i>
+                                                    
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-body border-top py-3">
+                                            <div class="text-truncate">
+                                                <span class="badge bg-secondary-subtle text-secondary font-size-11"><i
+                                                        class="mdi mdi-menu-up"> </i> View all </span>
+                                                <span class="text-muted ms-2">From previous period</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <div class="d-flex">
+                                                <div class="flex-1 overflow-hidden">
+                                                    <h4 class="mb-2">Outstanding</h4>
+                                                    <p class="text-truncate font-size-14 mb-0">₹31,500</p>
+                                                </div>
+                                                <div class="text-primary ms-auto">
+                                                    <i class="ri-store-2-line font-size-24"></i>
+                                                    
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-body border-top py-3">
+                                            <div class="text-truncate">
+                                                <span class="badge bg-success-subtle text-success font-size-11"><i
+                                                        class="mdi mdi-menu-up"> </i> View all </span>
+                                                <span class="text-muted ms-2">From previous period</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- end row -->
+
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="float-end d-none d-md-inline-block">
+                                        <div class="btn-group mb-2">
+                                            <button type="button" class="btn btn-sm btn-light">Today</button>
+                                            <button type="button" class="btn btn-sm btn-light active">Weekly</button>
+                                            <button type="button" class="btn btn-sm btn-light">Monthly</button>
+                                        </div>
+                                    </div>
+                                    <h4 class="card-title mb-4">Revenue Analytics</h4>
+                                    <div>
+                                        <div id="line-column-chart" class="apex-charts" dir="ltr"></div>
+                                        <!-- <div id="morris-bar-example"></div> -->
+                                    </div>
+                                </div>
+
+                                <div class="card-body border-top text-center">
+                                    <div class="row">
+                                        <div class="col-sm-4">
+                                            <div class="d-inline-flex">
+                                                <h5 class="me-2">₹12,253</h5>
+                                                <div class="text-success">
+                                                    <i class="mdi mdi-menu-up font-size-14"> </i>2.2 %
+                                                </div>
+                                            </div>
+                                            <p class="text-muted text-truncate mb-0">This month</p>
+                                        </div>
+
+                                        <div class="col-sm-4">
+                                            <div class="mt-4 mt-sm-0">
+                                                <p class="mb-2 text-muted text-truncate"><i
+                                                        class="mdi mdi-circle text-primary font-size-10 me-1"></i> This
+                                                    Year :</p>
+                                                <div class="d-inline-flex">
+                                                    <h5 class="mb-0 me-2">₹ 34,254</h5>
+                                                    <div class="text-success">
+                                                        <i class="mdi mdi-menu-up font-size-14"> </i>2.1 %
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <div class="mt-4 mt-sm-0">
+                                                <p class="mb-2 text-muted text-truncate"><i
+                                                        class="mdi mdi-circle text-success font-size-10 me-1"></i>
+                                                    Previous Year :</p>
+                                                <div class="d-inline-flex">
+                                                    <h5 class="mb-0">₹ 32,695</h5>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        
+                    </div>
+                    <!-- end row -->
+
+                    
+                    <!-- end row -->
+
+                    <div class="row">
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="dropdown float-end">
+                                        <a href="#" class="dropdown-toggle arrow-none card-drop"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            <i class="mdi mdi-dots-vertical"></i>
+                                        </a>
+                                        <div class="dropdown-menu dropdown-menu-end">
+                                            <!-- item-->
+                                            <a href="javascript:void(0);" class="dropdown-item">Sales Report</a>
+                                            <!-- item-->
+                                            <a href="javascript:void(0);" class="dropdown-item">Export Report</a>
+                                            <!-- item-->
+                                            <a href="javascript:void(0);" class="dropdown-item">Profit</a>
+                                            <!-- item-->
+                                            <a href="javascript:void(0);" class="dropdown-item">Action</a>
+                                        </div>
+                                    </div>
+
+                                    <h4 class="card-title mb-4">Interest Breakdown</h4>
+
+                                    <div data-simplebar style="max-height: 330px;">
+                                        <ul class="list-unstyled activity-wid">
+                                            <li class="activity-list">
+                                                <div class="activity-icon avatar-xs">
+                                                    <span
+                                                        class="avatar-title bg-primary-subtle text-primary rounded-circle">
+                                                        <i class="ri-edit-2-fill"></i>
+                                                    </span>
+                                                </div>
+                                                <div>
+                                                    <div>
+                                                        <h5 class="font-size-13">28 Apr, 2025 <small
+                                                                class="text-muted">12:07 am</small></h5>
+                                                    </div>
+
+                                                    <div>
+                                                        <p class="text-muted mb-0">Responded to need “Intrest
+                                                            Activities”</p>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="activity-list">
+                                                <div class="activity-icon avatar-xs">
+                                                    <span
+                                                        class="avatar-title bg-primary-subtle text-primary rounded-circle">
+                                                        <i class="ri-user-2-fill"></i>
+                                                    </span>
+                                                </div>
+                                                <div>
+                                                    <div>
+                                                        <h5 class="font-size-13">21 Apr, 2025 <small
+                                                                class="text-muted">08:01 pm</small></h5>
+                                                    </div>
+
+                                                    <div>
+                                                        <p class="text-muted mb-0">Added an interest “Volunteer
+                                                            Activities”</p>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="activity-list">
+                                                <div class="activity-icon avatar-xs">
+                                                    <span
+                                                        class="avatar-title bg-primary-subtle text-primary rounded-circle">
+                                                        <i class="ri-bar-chart-fill"></i>
+                                                    </span>
+                                                </div>
+                                                <div>
+                                                    <div>
+                                                        <h5 class="font-size-13">17 Apr, 2025 <small
+                                                                class="text-muted">09:23 am</small></h5>
+                                                    </div>
+
+                                                    <div>
+                                                        <p class="text-muted mb-0">Joined the group “Intrest
+                                                            Forum”</p>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="activity-list">
+                                                <div class="activity-icon avatar-xs">
+                                                    <span
+                                                        class="avatar-title bg-primary-subtle text-primary rounded-circle">
+                                                        <i class="ri-mail-fill"></i>
+                                                    </span>
+                                                </div>
+                                                <div>
+                                                    <div>
+                                                        <h5 class="font-size-13">11 Apr, 2025 <small
+                                                                class="text-muted">05:10 pm</small></h5>
+                                                    </div>
+
+                                                    <div>
+                                                        <p class="text-muted mb-0">Responded to need “In-Kind
+                                                            Opportunity”</p>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="activity-list">
+                                                <div class="activity-icon avatar-xs">
+                                                    <span
+                                                        class="avatar-title bg-primary-subtle text-primary rounded-circle">
+                                                        <i class="ri-calendar-2-fill"></i>
+                                                    </span>
+                                                </div>
+                                                <div>
+                                                    <div>
+                                                        <h5 class="font-size-13">07 Apr, 2025 <small
+                                                                class="text-muted">12:47 pm</small></h5>
+                                                    </div>
+
+                                                    <div>
+                                                        <p class="text-muted mb-0">Created need “Volunteer Activities”
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="activity-list">
+                                                <div class="activity-icon avatar-xs">
+                                                    <span
+                                                        class="avatar-title bg-primary-subtle text-primary rounded-circle">
+                                                        <i class="ri-edit-2-fill"></i>
+                                                    </span>
+                                                </div>
+                                                <div>
+                                                    <div>
+                                                        <h5 class="font-size-13">05 Apr, 2025 <small
+                                                                class="text-muted">03:09 pm</small></h5>
+                                                    </div>
+
+                                                    <div>
+                                                        <p class="text-muted mb-0">Attending the event “Some New Event”
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="activity-list">
+                                                <div class="activity-icon avatar-xs">
+                                                    <span
+                                                        class="avatar-title bg-primary-subtle text-primary rounded-circle">
+                                                        <i class="ri-user-2-fill"></i>
+                                                    </span>
+                                                </div>
+                                                <div>
+                                                    <div>
+                                                        <h5 class="font-size-13">02 Apr, 2025 <small
+                                                                class="text-muted">12:07 am</small></h5>
+                                                    </div>
+
+                                                    <div>
+                                                        <p class="text-muted mb-0">Responded to need “In-Kind
+                                                            Opportunity”</p>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-8">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="dropdown float-end">
+                                        <a href="#" class="dropdown-toggle arrow-none card-drop"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            <i class="mdi mdi-dots-vertical"></i>
+                                        </a>
+                                        <div class="dropdown-menu dropdown-menu-end">
+                                            <!-- item-->
+                                            <a href="javascript:void(0);" class="dropdown-item">Sales Report</a>
+                                            <!-- item-->
+                                            <a href="javascript:void(0);" class="dropdown-item">Export Report</a>
+                                            <!-- item-->
+                                            <a href="javascript:void(0);" class="dropdown-item">Profit</a>
+                                            <!-- item-->
+                                            <a href="javascript:void(0);" class="dropdown-item">Action</a>
+                                        </div>
+                                    </div>
+
+                                    <h4 class="card-title mb-4">Invoice Summary</h4>
+
+                                    <div class="table-responsive">
+                                        <table class="table table-centered datatable dt-responsive nowrap"
+                                            data-bs-page-length="5"
+                                            style="border-collapse: collapse; border-spacing: 0; width: 100%;">
+                                            <thead class="table-light">
+                                                <tr>
+                                                    <th style="width: 20px;">
+                                                        <div class="form-check">
+                                                            <input type="checkbox" class="form-check-input"
+                                                                id="ordercheck">
+                                                            <label class="form-check-label mb-0"
+                                                                for="ordercheck">&nbsp;</label>
+                                                        </div>
+                                                    </th>
+                                                    <th>Order ID</th>
+                                                    <th>Date</th>
+                                                    <th>Billing Name</th>
+                                                    <th>Total</th>
+                                                    <th>Payment Status</th>
+                                                    <th style="width: 120px;">Action</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <div class="form-check">
+                                                            <input type="checkbox" class="form-check-input"
+                                                                id="ordercheck1">
+                                                            <label class="form-check-label mb-0"
+                                                                for="ordercheck1">&nbsp;</label>
+                                                        </div>
+                                                    </td>
+
+                                                    <td><a href="javascript: void(0);"
+                                                            class="text-dark fw-bold">TS1572</a> </td>
+                                                    <td>
+                                                        04 Apr, 2025
+                                                    </td>
+                                                    <td>Kumar Gadila</td>
+
+                                                    <td>
+                                                        ₹172
+                                                    </td>
+                                                    <td>
+                                                        <div class="badge bg-success-subtle text-success font-size-12">
+                                                            Paid</div>
+                                                    </td>
+                                                    <td id="tooltip-container1">
+                                                        <a href="javascript:void(0);" class="me-3 text-primary"
+                                                            data-bs-container="#tooltip-container1"
+                                                            data-bs-toggle="tooltip" data-bs-placement="top"
+                                                            title="Edit"><i class="mdi mdi-pencil font-size-18"></i></a>
+                                                        <a href="javascript:void(0);" class="text-danger"
+                                                            data-bs-container="#tooltip-container1"
+                                                            data-bs-toggle="tooltip" data-bs-placement="top"
+                                                            title="Delete"><i
+                                                                class="mdi mdi-trash-can font-size-18"></i></a>
+                                                    </td>
+                                                </tr>
+                                                
+                                                
+                                                <tr>
+                                                    <td>
+                                                        <div class="form-check">
+                                                            <input type="checkbox" class="form-check-input"
+                                                                id="ordercheck7">
+                                                            <label class="form-check-label mb-0"
+                                                                for="ordercheck7">&nbsp;</label>
+                                                        </div>
+                                                    </td>
+
+                                                    <td><a href="javascript: void(0);"
+                                                            class="text-dark fw-bold">TS1566</a> </td>
+                                                    <td>
+                                                        30 Mar, 2025
+                                                    </td>
+                                                    <td>Suresh Chandra</td>
+
+                                                    <td>
+                                                        ₹112
+                                                    </td>
+                                                    <td>
+                                                        <div class="badge bg-success-subtle text-success font-size-12">
+                                                            Paid</div>
+                                                    </td>
+                                                    <td id="tooltip-container6">
+                                                        <a href="javascript:void(0);" class="me-3 text-primary"
+                                                            data-bs-container="#tooltip-container6"
+                                                            data-bs-toggle="tooltip" data-bs-placement="top"
+                                                            title="Edit"><i class="mdi mdi-pencil font-size-18"></i></a>
+                                                        <a href="javascript:void(0);" class="text-danger"
+                                                            data-bs-container="#tooltip-container6"
+                                                            data-bs-toggle="tooltip" data-bs-placement="top"
+                                                            title="Delete"><i
+                                                                class="mdi mdi-trash-can font-size-18"></i></a>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <div class="form-check">
+                                                            <input type="checkbox" class="form-check-input"
+                                                                id="ordercheck8">
+                                                            <label class="form-check-label mb-0"
+                                                                for="ordercheck8">&nbsp;</label>
+                                                        </div>
+                                                    </td>
+
+                                                    <td><a href="javascript: void(0);"
+                                                            class="text-dark fw-bold">TS1565</a> </td>
+                                                    <td>
+                                                        29 Mar, 2025
+                                                    </td>
+                                                    <td>Umesh Yadav</td>
+
+                                                    <td>
+                                                        ₹123
+                                                    </td>
+                                                    <td>
+                                                        <div class="badge bg-success-subtle text-success font-size-12">
+                                                            Paid</div>
+                                                    </td>
+                                                    <td id="tooltip-container7">
+                                                        <a href="javascript:void(0);" class="me-3 text-primary"
+                                                            data-bs-container="#tooltip-container7"
+                                                            data-bs-toggle="tooltip" data-bs-placement="top"
+                                                            title="Edit"><i class="mdi mdi-pencil font-size-18"></i></a>
+                                                        <a href="javascript:void(0);" class="text-danger"
+                                                            data-bs-container="#tooltip-container7"
+                                                            data-bs-toggle="tooltip" data-bs-placement="top"
+                                                            title="Delete"><i
+                                                                class="mdi mdi-trash-can font-size-18"></i></a>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <div class="form-check">
+                                                            <input type="checkbox" class="form-check-input"
+                                                                id="ordercheck9">
+                                                            <label class="form-check-label mb-0"
+                                                                for="ordercheck9">&nbsp;</label>
+                                                        </div>
+                                                    </td>
+
+                                                    <td><a href="javascript: void(0);"
+                                                            class="text-dark fw-bold">TS1564</a> </td>
+                                                    <td>
+                                                        28 Mar, 2025
+                                                    </td>
+                                                    <td>Naresh kumar</td>
+
+                                                    <td>
+                                                        ₹141
+                                                    </td>
+                                                    <td>
+                                                        <div class="badge bg-success-subtle text-success font-size-12">
+                                                            Paid</div>
+                                                    </td>
+                                                    <td id="tooltip-container8">
+                                                        <a href="javascript:void(0);" class="me-3 text-primary"
+                                                            data-bs-container="#tooltip-container8"
+                                                            data-bs-toggle="tooltip" data-bs-placement="top"
+                                                            title="Edit"><i class="mdi mdi-pencil font-size-18"></i></a>
+                                                        <a href="javascript:void(0);" class="text-danger"
+                                                            data-bs-container="#tooltip-container8"
+                                                            data-bs-toggle="tooltip" data-bs-placement="top"
+                                                            title="Delete"><i
+                                                                class="mdi mdi-trash-can font-size-18"></i></a>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <div class="form-check">
+                                                            <input type="checkbox" class="form-check-input"
+                                                                id="ordercheck10">
+                                                            <label class="form-check-label mb-0"
+                                                                for="ordercheck10">&nbsp;</label>
+                                                        </div>
+                                                    </td>
+
+                                                    <td><a href="javascript: void(0);"
+                                                            class="text-dark fw-bold">TS1563</a> </td>
+                                                    <td>
+                                                        28 Mar, 2025
+                                                    </td>
+                                                    <td>Mahender Reddy</td>
+
+                                                    <td>
+                                                        ₹164
+                                                    </td>
+                                                    <td>
+                                                        <div class="badge bg-warning-subtle text-warning font-size-12">
+                                                            unpaid</div>
+                                                    </td>
+                                                    <td id="tooltip-container9">
+                                                        <a href="javascript:void(0);" class="me-3 text-primary"
+                                                            data-bs-container="#tooltip-container9"
+                                                            data-bs-toggle="tooltip" data-bs-placement="top"
+                                                            title="Edit"><i class="mdi mdi-pencil font-size-18"></i></a>
+                                                        <a href="javascript:void(0);" class="text-danger"
+                                                            data-bs-container="#tooltip-container9"
+                                                            data-bs-toggle="tooltip" data-bs-placement="top"
+                                                            title="Delete"><i
+                                                                class="mdi mdi-trash-can font-size-18"></i></a>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- end row -->
+
+                </div> <!-- container-fluid -->
+            </div>
+            <!-- End Page-content -->
+
+            <footer class="footer">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <script>document.write(new Date().getFullYear())</script> ©Forest.
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="text-sm-end d-none d-sm-block">
+                                designed <i class="mdi mdi-heart text-danger"></i> by Gvr
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+        <!-- end main content-->
+
+    </div>
+    <!-- END layout-wrapper -->
+
+    <!-- JAVASCRIPT -->
+    <script src="assets/libs/jquery/jquery.min.js"></script>
+    <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/libs/metismenu/metisMenu.min.js"></script>
+    <script src="assets/libs/simplebar/simplebar.min.js"></script>
+    <script src="assets/libs/node-waves/waves.min.js"></script>
+
+    <!-- morris chart -->
+    <script src="assets/libs/morris.js/morris.min.js"></script>
+    <script src="assets/libs/apexcharts/apexcharts.min.js"></script>
+
+    <script src="assets/libs/raphael/raphael.min.js"></script>
+
+    <!-- jquery.vectormap map -->
+    <script src="assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.min.js"></script>
+    <script src="assets/libs/admin-resources/jquery.vectormap/maps/jquery-jvectormap-us-merc-en.js"></script>
+
+    <!-- Required datatable js -->
+    <script src="assets/libs/datatables.net/js/jquery.dataTables.min.js"></script>
+    <script src="assets/libs/datatables.net-bs4/js/dataTables.bootstrap4.min.js"></script>
+
+    <!-- Responsive examples -->
+    <script src="assets/libs/datatables.net-responsive/js/dataTables.responsive.min.js"></script>
+    <script src="assets/libs/datatables.net-responsive-bs4/js/responsive.bootstrap4.min.js"></script>
+    <!-- <script src="assets/libs/apexcharts/apexcharts.min.js"></script> -->
+
+    <script src="assets/js/pages/dashboard.init.js"></script>
+
+    <script src="assets/js/app.js"></script>
+
+</body>
+
+</html>

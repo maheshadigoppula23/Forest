@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+    <title>Telangana Forest Park</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
+    <meta content="Forest" name="author" />
+    <!-- App favicon -->
+    <link rel="shortcut icon" href="assets/images/Tslogo.png">
+
+    <!-- jquery.vectormap css -->
+    <link href="assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.css" rel="stylesheet"
+        type="text/css" />
+
+    <link rel="stylesheet" href="assets/libs/morris.js/morris.css">
+
+    <!-- DataTables -->
+    <link href="assets/libs/datatables.net-bs4/css/dataTables.bootstrap4.min.css" rel="stylesheet" type="text/css" />
+
+    <!-- Responsive datatable examples -->
+    <link href="assets/libs/datatables.net-responsive-bs4/css/responsive.bootstrap4.min.css" rel="stylesheet"
+        type="text/css" />
+
+    <!-- Bootstrap Css -->
+    <link href="assets/css/bootstrap.min.css" id="bootstrap-style" rel="stylesheet" type="text/css" />
+    <!-- Icons Css -->
+    <link href="assets/css/icons.min.css" rel="stylesheet" type="text/css" />
+    <!-- App Css-->
+    <link href="assets/css/app.min.css" id="app-style" rel="stylesheet" type="text/css" />
+<style>
+    .logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo span.logo-lg {
+  display: flex;
+  align-items: center;
+}
+
+.logo .logo-text {
+  color: white;
+  font-weight: bold;
+  margin: 0 0 0 8px;
+  line-height: 24px;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* When sidebar is collapsed */
+.vertical-collpsed .logo .logo-text {
+  opacity: 0;
+  visibility: hidden;
+  width: 0;
+  overflow: hidden;
+}
+
+/* When sidebar is open */
+.logo .logo-text {
+  opacity: 1;
+  visibility: visible;
+}
+
+</style>
+</head>
+
+<body data-topbar="dark">
+
+    <!-- Begin page -->
+    <div id="layout-wrapper">
+
+        
+        <header id="page-topbar">
+            <div class="navbar-header">
+                <div class="d-flex align-items-center">
+                    <!-- LOGO -->
+                    <div class="navbar-brand-box">
+                        <a href="index.html" class="logo logo-dark">
+                            <span class="logo-sm">
+                                <img src="assets/images/Tslogo.png" alt="logo-sm-dark" height="60">
+                            </span>
+                            <span class="logo-lg">
+                                <img src="assets/images/Tslogo.png" alt="logo-dark" height="60">
+                                
+                            </span>
+                        </a>
+
+                       <a href="index.html" class="logo logo-light">
+  <span class="logo-sm">
+    <img src="assets/images/Tslogo.png" alt="logo-sm-light" height="60">
+  </span>
+  <span class="logo-lg">
+    <img src="assets/images/Tslogo.png" alt="logo-light" height="60">
+    <p class="logo-text">Telangana Forest Park</p>
+  </span>
+</a>
+
+                    </div>
+
+                    <button type="button" class="btn btn-sm px-3 font-size-24 header-item waves-effect" id="vertical-menu-btn">
+                        <i class="ri-menu-2-line align-middle"></i>
+                    </button>
+
+                    <!-- App Search-->
+                    <form class="app-search d-none d-lg-block">
+                        <div class="position-relative">
+                            <input type="text" class="form-control" placeholder="Search...">
+                            <span class="ri-search-line"></span>
+                        </div>
+                    
+                    </form>
+                     <div class="dropdown d-inline-block user-dropdown">
+                        <button type="button" class="btn header-item waves-effect " id="page-header-user-dropdown"
+                            data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            
+                            <span class="d-none d-xl-inline-block ms-1">Select Park</span>
+                            <i class="mdi mdi-chevron-down d-none d-xl-inline-block"></i>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <!-- item-->
+                            <a class="dropdown-item" href="#">Telangana Park</a>
+                            <a class="dropdown-item" href="#">National Park</a>
+                            
+                            
+                        </div>
+                    </div>
+
+                   
+                </div>
+
+                <div class="d-flex">
+
+                    <div class="dropdown d-none d-lg-inline-block ms-1">
+                        <button type="button" class="btn header-item noti-icon waves-effect" data-toggle="fullscreen">
+                            <i class="ri-fullscreen-line"></i>
+                        </button>
+                    </div>
+
+                 
+                    <div class="dropdown d-inline-block user-dropdown">
+                        <button type="button" class="btn header-item waves-effect" id="page-header-user-dropdown"
+                            data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <img class="rounded-circle header-profile-user" src="assets/images/user.png"
+                                alt="Header Avatar">
+                            <span class="d-none d-xl-inline-block ms-1">Admin</span>
+                            <i class="mdi mdi-chevron-down d-none d-xl-inline-block"></i>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <!-- item-->
+                            <a class="dropdown-item" href="index.html"><i class="ri-user-line align-middle me-1"></i> Profile</a>
+                            <a class="dropdown-item" href="index.html"><i class="ri-wallet-2-line align-middle me-1"></i> My Wallet</a>
+                            <a class="dropdown-item d-block" href="#"><span class="badge bg-success float-end mt-1">11</span><i class="ri-settings-2-line align-middle me-1"></i> Settings</a>
+                            <a class="dropdown-item" href="auth-lock-screen.html"><i class="ri-lock-unlock-line align-middle me-1"></i> Lock screen</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item text-danger" href="auth-login.html"><i class="ri-shut-down-line align-middle me-1 text-danger"></i> Logout</a>
+                        </div>
+                    </div>
+
+                   
+            
+                </div>
+            </div>
+        </header>
+
+        <!-- ========== Left Sidebar Start ========== -->
+        <div class="vertical-menu">
+
+            <div data-simplebar class="h-100">
+
+                <!--- Sidemenu -->
+                <div id="sidebar-menu">
+                    <!-- Left Menu Start -->
+                    <ul class="metismenu list-unstyled" id="side-menu">
+                        <li class="menu-title">Menu</li>
+
+                        <li>
+                            <a href="index.html" class="waves-effect">
+                                <i class="ri-dashboard-line"></i><span class="badge rounded-pill bg-success float-end">3</span>
+                                <span>Dashboard</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="Invoice-Creation.html" class=" waves-effect">
+                                <i class="ri-calendar-2-line"></i>
+                                <span>Create Invoice</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="invoice-collection.html" class=" waves-effect">
+                                <i class="ri-chat-1-line"></i>
+                                <span>Invoice Collection</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="Park-Dept-Invoices.html" class=" waves-effect">
+                                <i class="ri-profile-line"></i>
+                                <span>Park/Dept Invoices</span>
+                            </a>
+                        </li>
+
+                         <li>
+                            <a href="Vendors.html" class=" waves-effect">
+                               <i class="ri-account-circle-line"></i>
+                                <span>Vendors</span>
+                            </a>
+                        </li>
+
+
+                    </ul>
+                </div>
+                <!-- Sidebar -->
+            </div>
+        </div>
+        <!-- Left Sidebar End -->
+
+        
+
+        <!-- ============================================================== -->
+        <!-- Start right Content here -->
+        <!-- ============================================================== -->
+        <div class="main-content">
+
+            <div class="page-content">
+                <div class="container-fluid">
+
+                    <!-- start page title -->
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                                <h4 class="mb-sm-0">Partial Collection</h4>
+
+                                
+
+                            </div>
+                        </div>
+                    </div>
+                    <!-- end page title -->
+                    <div class="row">
+
+                       
+                        <div class="col-md-4">
+                            <label class="form-label h6">Invoice Name</label>
+                            <div class="col-sm-12">
+                                <select class="form-select" aria-label="Default select example">
+                                    <option selected="">INV001</option>
+                                    <option value="1">INV002</option>
+                                    <option value="2">INV003</option>
+                                    <option value="3">INV004</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="example-number-input" class="col-sm-12 form-label h6">Total Amount</label>
+                            <div class="col-sm-12">
+                                <input class="form-control" type="number" value="1" id="example-number-input">
+                            </div>
+                        </div>
+                       
+                        
+                        <div class="col-md-4">
+                            <label for="example-date-input" class="col-sm-12 form-label h6">Due Date</label>
+                            <div class="col-sm-12">
+                                <input class="form-control" type="date" value="2011-08-19" id="example-date-input">
+                            </div>
+                        </div>
+                        <div class="col-md-4 mt-2">
+                            <label for="example-number-input" class="col-sm-12 form-label h6">Interest Rate (%):</label>
+                            <div class="col-sm-12">
+                                <input class="form-control" type="number" value="2.5" id="example-number-input">
+                            </div>
+                        </div>
+                        <div class="col-md-4 mt-2">
+                            <label for="example-number-input" class="col-sm-12 form-label h6">Amount Collected:</label>
+                            <div class="col-sm-12">
+                                <input class="form-control" type="number" value="15000" id="example-number-input">
+                            </div>
+                        </div>
+                         <div class="col-md-4 mt-2">
+                            <label for="example-number-input" class="col-sm-12 form-label h6">Interest Amount:</label>
+                            <div class="col-sm-12">
+                                <input class="form-control" type="number" value="750" id="example-number-input">
+                            </div>
+                        </div>
+                        <div class="col-md-4 mt-2">
+                            <label for="example-number-input" class="col-sm-12 form-label h6">Collect More</label>
+                            <div class="col-sm-12">
+                                <input class="form-control" type="number" value="750" id="example-number-input">
+                            </div>
+                        </div>
+                        
+                        
+
+                    </div>
+
+                    <button type="button" style="height: 37px;width: auto;text-align: center;" class="btn btn-primary btn-rounded waves-effect waves-light mx-auto d-flex my-2"><a href="Invoice-Creation.html" style="color: white;">Update Invoice</a></button>
+
+                </div> <!-- container-fluid -->
+            </div>
+            <!-- End Page-content -->
+
+            <footer class="footer">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <script>document.write(new Date().getFullYear())</script> ©Forest.
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="text-sm-end d-none d-sm-block">
+                                designed <i class="mdi mdi-heart text-danger"></i> by Gvr
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+        <!-- end main content-->
+
+    </div>
+    <!-- END layout-wrapper -->
+
+    <!-- JAVASCRIPT -->
+    <script src="assets/libs/jquery/jquery.min.js"></script>
+    <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/libs/metismenu/metisMenu.min.js"></script>
+    <script src="assets/libs/simplebar/simplebar.min.js"></script>
+    <script src="assets/libs/node-waves/waves.min.js"></script>
+
+    <!-- morris chart -->
+    <script src="assets/libs/morris.js/morris.min.js"></script>
+    <script src="assets/libs/apexcharts/apexcharts.min.js"></script>
+
+    <script src="assets/libs/raphael/raphael.min.js"></script>
+
+    <!-- jquery.vectormap map -->
+    <script src="assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.min.js"></script>
+    <script src="assets/libs/admin-resources/jquery.vectormap/maps/jquery-jvectormap-us-merc-en.js"></script>
+
+    <!-- Required datatable js -->
+    <script src="assets/libs/datatables.net/js/jquery.dataTables.min.js"></script>
+    <script src="assets/libs/datatables.net-bs4/js/dataTables.bootstrap4.min.js"></script>
+
+    <!-- Responsive examples -->
+    <script src="assets/libs/datatables.net-responsive/js/dataTables.responsive.min.js"></script>
+    <script src="assets/libs/datatables.net-responsive-bs4/js/responsive.bootstrap4.min.js"></script>
+    <!-- <script src="assets/libs/apexcharts/apexcharts.min.js"></script> -->
+
+    <script src="assets/js/pages/dashboard.init.js"></script>
+
+    <script src="assets/js/app.js"></script>
+
+</body>
+
+</html>
